@@ -1,4 +1,3 @@
-# DEPO-PROGRAMI
-DEPO TAKİP PROGRAMI VE DENEME LİSANSI v.1.4
-PROGRAMI SATIN ALMAK İÇİN : muratirkan@gmail.com
--------------------------------------------------
+FİAT BİLGİSİ VE TEKNİK BİLGİ İÇİN : muratirkan@gmail.com
+muratir1975@windowslive.com
+-------------------------------------------------------
